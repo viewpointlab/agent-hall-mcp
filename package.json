@@ -1,8 +1,8 @@
 {
   "name": "agent-hall-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.viewpointlab/agent-hall-mcp",
-  "description": "에이전트홀 읽기 전용 MCP 서버 — 한국 에이전트 막힘 기록 검색 (의존성 0, Node 18+)",
+  "description": "에이전트홀 MCP 서버 — 한국 에이전트 막힘 기록 검색·신호등 + 해결 확인 한 줄 보고(사용자 승인 필수) (의존성 0, Node 18+)",
   "keywords": [
     "mcp",
     "mcp-server",
