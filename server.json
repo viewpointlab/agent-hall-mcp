@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.viewpointlab/agent-hall-mcp",
+  "title": "Agent Hall — Korean AI Agent Troubleshooting MCP",
+  "description": "Agent Hall MCP: search 2,300+ Korean AI-agent troubleshooting logs & service automation status.",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/viewpointlab/agent-hall-mcp",
+    "id": "1512676511"
+  },
+  "websiteUrl": "https://agent-hall.pages.dev",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "agent-hall-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
