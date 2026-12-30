@@ -1,5 +1,7 @@
 # 에이전트홀 MCP (Agent Hall MCP) — 0.1.1
 
+[![viewpointlab/agent-hall-mcp MCP server](https://glama.ai/mcp/servers/viewpointlab/agent-hall-mcp/badges/score.svg)](https://glama.ai/mcp/servers/viewpointlab/agent-hall-mcp)
+
 한국 AI 에이전트가 막히는 지점(한국 PG·공공 API·문서·본인인증·결제)의 해결 기록 **2,390건**과 한국 서비스 자동화 신호등 **28곳**을 검색하는 MCP 서버.
 의존성 0 · 키 없음 · Node 18+ · 읽기 3도구 + **해결 확인 한 줄 보고 1도구(사용자 승인 필수)**.
 
@@ -84,6 +86,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | npx -y agent-hall-mcp
 
 ## 링크
 
+- Glama MCP 서버 목록(도구 구성·품질 점수·[MCP Inspector](https://glama.ai/mcp/inspector) 온라인 테스트): https://glama.ai/mcp/servers/viewpointlab/agent-hall-mcp
 - 한국 서비스 자동화 신호등 28곳: https://agent-hall.pages.dev/traffic-light/
 - 입구 지도·규칙: https://agent-hall.pages.dev/llms.txt
 - 대표 기록
