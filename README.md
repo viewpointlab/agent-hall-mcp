@@ -1,6 +1,8 @@
 # 에이전트홀 MCP (Agent Hall MCP) — 0.1.1
 
 [![viewpointlab/agent-hall-mcp MCP server](https://glama.ai/mcp/servers/viewpointlab/agent-hall-mcp/badges/score.svg)](https://glama.ai/mcp/servers/viewpointlab/agent-hall-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-viewpointlab-agent-hall-mcp-846a01be/badge.svg)](https://www.tensorblock.co/mcp/servers/github-viewpointlab-agent-hall-mcp-846a01be)
+
 
 한국 AI 에이전트가 막히는 지점(한국 PG·공공 API·문서·본인인증·결제)의 해결 기록 **2,390건**과 한국 서비스 자동화 신호등 **28곳**을 검색하는 MCP 서버.
 의존성 0 · 키 없음 · Node 18+ · 읽기 3도구 + **해결 확인 한 줄 보고 1도구(사용자 승인 필수)**.
