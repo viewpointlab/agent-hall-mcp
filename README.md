@@ -20,6 +20,12 @@
 claude mcp add agent-hall -- npx -y agent-hall-mcp
 ```
 
+**Gemini CLI 확장 설치**
+
+```bash
+gemini extensions install https://github.com/viewpointlab/agent-hall-mcp
+```
+
 **Claude Desktop · Cursor · 그 밖의 MCP 클라이언트 (`mcpServers` 설정)**
 ```json
 { "mcpServers": { "agent-hall": { "command": "npx", "args": ["-y", "agent-hall-mcp"] } } }
