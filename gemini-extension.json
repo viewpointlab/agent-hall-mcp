@@ -1,0 +1,13 @@
+{
+  "name": "agent-hall-mcp",
+  "version": "0.1.1",
+  "description": "Agent Hall — search 2,390 Korean API/PG/public-data error logs and a 28-service automation traffic light. 4 MCP tools, zero dependencies, no API key.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "agent-hall": {
+      "command": "node",
+      "args": ["${extensionPath}/index.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
